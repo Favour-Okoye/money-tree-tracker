@@ -1,8 +1,63 @@
 {
   "note": "Guest appearances on other channels. Hand-add entries or run `python -m pipeline.radar`.",
-  "generated_at": "2026-11-01T12:35:51Z",
-  "count": 88,
+  "generated_at": "2026-12-02T01:03:00Z",
+  "count": 97,
   "appearances": [
+    {
+      "id": "FkkjFSS9DN8",
+      "title": "The secret to becoming wealthy - Grace Ofure #GraceOfure #LifeCard",
+      "host_show": "Hunter Digital Tv",
+      "channel_id": "UCaLo8EQ-X4sEJQoZcFcGUoA",
+      "url": "https://www.youtube.com/watch?v=FkkjFSS9DN8",
+      "published_at": "2026-11-03T18:20:48Z",
+      "duration_s": 105,
+      "source": "radar",
+      "first_seen_at": "2026-12-02T01:02:53Z"
+    },
+    {
+      "id": "7cS_S9NP02Y",
+      "title": "🚩GRACE OFURE & STEPHEN AKINTAYO: DIFFERENT FACES, SIMILAR STRATEGY.. #shorts #realestatefraud #trend",
+      "host_show": "Encumbered Properties",
+      "channel_id": "UCnLukgzRHh6npk3-ktb_K2A",
+      "url": "https://www.youtube.com/watch?v=7cS_S9NP02Y",
+      "published_at": "2026-11-02T13:50:23Z",
+      "duration_s": 68,
+      "source": "radar",
+      "first_seen_at": "2026-12-02T01:02:53Z"
+    },
+    {
+      "id": "n9rnqgWK-LQ",
+      "title": "🚩HOW GRACE OFURE USED LIFECARD INVESTMENT ON SUBSCRIBERS... #shortsviral #investmentfraud #news",
+      "host_show": "Encumbered Properties",
+      "channel_id": "UCnLukgzRHh6npk3-ktb_K2A",
+      "url": "https://www.youtube.com/watch?v=n9rnqgWK-LQ",
+      "published_at": "2026-11-01T15:55:11Z",
+      "duration_s": 60,
+      "source": "radar",
+      "first_seen_at": "2026-12-02T01:02:53Z"
+    },
+    {
+      "id": "i3opuJ6ybqY",
+      "title": "Grace Ofure on Money, Wealth, Ambition & Purpose. | Everyday Woman Podcast | Hosted by Mahira",
+      "host_show": "Hunter Digital Tv",
+      "channel_id": "UCaLo8EQ-X4sEJQoZcFcGUoA",
+      "url": "https://www.youtube.com/watch?v=i3opuJ6ybqY",
+      "published_at": "2026-10-31T17:00:08Z",
+      "duration_s": 3292,
+      "source": "radar",
+      "first_seen_at": "2026-12-02T01:02:53Z"
+    },
+    {
+      "id": "Fb9weNxs3SM",
+      "title": "Grace Ofure Reel 03   You Cannot Walk Back On A Contract",
+      "host_show": "Gp Njoku",
+      "channel_id": "UCjsHrPiUuacAUE4DwVltdXQ",
+      "url": "https://www.youtube.com/watch?v=Fb9weNxs3SM",
+      "published_at": "2026-10-29T23:42:44Z",
+      "duration_s": 43,
+      "source": "radar",
+      "first_seen_at": "2026-12-02T01:02:53Z"
+    },
     {
       "id": "NzfaPlK7s8w",
       "title": "IS GRACE OFURE A SCAM? what really happened - PART 2",
@@ -13,6 +68,39 @@
       "duration_s": 2962,
       "source": "radar",
       "first_seen_at": "2026-11-01T12:35:45Z"
+    },
+    {
+      "id": "fC0FTNOkNF4",
+      "title": "SHECAN DOMORE PODCAST WITH GRACE OFURE",
+      "host_show": "Shecan Domore",
+      "channel_id": "UCK2yCD2xTfWhGh1-zUWejEA",
+      "url": "https://www.youtube.com/watch?v=fC0FTNOkNF4",
+      "published_at": "2026-10-28T00:26:54Z",
+      "duration_s": 3931,
+      "source": "radar",
+      "first_seen_at": "2026-12-02T01:02:53Z"
+    },
+    {
+      "id": "wfZAgdyM5CA",
+      "title": "Scam Alert ‼️ | Grace Ofure | LifeCard International Real Estate Company",
+      "host_show": "Let's Talk About Us with Uche",
+      "channel_id": "UCXuSDM7T--N3yE8dQCfZ7Sw",
+      "url": "https://www.youtube.com/watch?v=wfZAgdyM5CA",
+      "published_at": "2026-10-27T16:47:24Z",
+      "duration_s": 179,
+      "source": "radar",
+      "first_seen_at": "2026-12-02T01:02:53Z"
+    },
+    {
+      "id": "peHdzoCYbiw",
+      "title": "Grace Ofure Reel 05   The Customer Issue Is Secondary",
+      "host_show": "Gp Njoku",
+      "channel_id": "UCjsHrPiUuacAUE4DwVltdXQ",
+      "url": "https://www.youtube.com/watch?v=peHdzoCYbiw",
+      "published_at": "2026-10-26T16:43:39Z",
+      "duration_s": 66,
+      "source": "radar",
+      "first_seen_at": "2026-12-02T01:02:53Z"
     },
     {
       "id": "YsWEmjZqq3o",
@@ -376,6 +464,17 @@
       "duration_s": 1078,
       "source": "radar",
       "first_seen_at": "2026-08-21T14:11:00Z"
+    },
+    {
+      "id": "fORrxP3WY9M",
+      "title": "The Cheapest Way To Be Poor - Apostle  Femi Lazarus and Grace Ofure #money #wealthy #moneychallenge",
+      "host_show": "Spymedia_",
+      "channel_id": "UCSsjzJ89P3hJpLW1Bd9YIbA",
+      "url": "https://www.youtube.com/watch?v=fORrxP3WY9M",
+      "published_at": "2026-07-17T21:49:08Z",
+      "duration_s": 61,
+      "source": "radar",
+      "first_seen_at": "2026-12-02T01:02:53Z"
     },
     {
       "id": "AxTEpnEyXaE",
