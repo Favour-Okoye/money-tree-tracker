@@ -4,9 +4,21 @@
     "handle": "@graceofure",
     "title": "Grace Ofure Zone"
   },
-  "generated_at": "2026-12-04T22:28:19Z",
-  "count": 942,
+  "generated_at": "2026-12-05T17:55:39Z",
+  "count": 943,
   "videos": [
+    {
+      "id": "QmB5q7nZVaA",
+      "title": "5 December 2026",
+      "published_at": "2026-12-05T11:51:15Z",
+      "first_seen_at": "2026-12-05T17:55:39Z",
+      "thumbnail": "https://i2.ytimg.com/vi/QmB5q7nZVaA/hqdefault.jpg",
+      "description_snippet": "Every season has something to teach us. Sometimes, the moments we consider setbacks are actually preparing us for greater responsibility and purpose.\n\nMy commitment remains the same: transforming minds towards wealth, creating lasting impact and building legacies that outlive us.\n\nThe journey contin",
+      "duration_s": null,
+      "is_short": null,
+      "removed": false,
+      "source": "rss"
+    },
     {
       "id": "vZxu4xeGsPo",
       "title": "When God Changes Your Strategy #businessmindset #faithandbusiness #entrepreneurship",
@@ -354,18 +366,6 @@
       "is_short": false,
       "removed": false,
       "source": "api"
-    },
-    {
-      "id": "3C4eknlF_gc",
-      "title": "You Can Be Highly Qualified and Still Struggle at Work, Here’s Why",
-      "published_at": "2026-09-22T17:00:07Z",
-      "first_seen_at": "2026-09-22T16:54:39Z",
-      "thumbnail": "https://i4.ytimg.com/vi/3C4eknlF_gc/hqdefault.jpg",
-      "description_snippet": "Technical skills, qualifications, and experience matter—but so does your ability to understand and manage your emotions and relate effectively with others.\n\nIn this session, discover the five key components of emotional intelligence and how they can transform the way you communicate, handle pressure",
-      "duration_s": null,
-      "is_short": null,
-      "removed": true,
-      "source": "rss"
     }
   ]
 }
